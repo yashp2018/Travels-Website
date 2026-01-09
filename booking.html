@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Book Your Trip | Skywings Travel</title>
+  </head>
+  <body>
+    <nav>
+      <div class="nav__header">
+        <div class="nav__logo">
+          <a href="index.html" class="logo">Skywings</a>
+        </div>
+        <div class="nav__menu__btn" id="menu-btn">
+          <i class="ri-menu-line"></i>
+        </div>
+      </div>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="about.html">ABOUT</a></li>
+        <li><a href="destinations.html">DESTINATIONS</a></li>
+        <li><a href="packages.html">PACKAGES</a></li>
+        <li><a href="gallery.html">GALLERY</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+        <li><a href="booking.html">BOOK TRIP</a></li>
+      </ul>
+      <div class="nav__btns">
+        <button class="btn" onclick="window.location.href='booking.html'">BOOK TRIP</button>
+      </div>
+    </nav>
+
+    <section class="section__container booking__hero">
+      <h1 class="section__header">Book Your Dream Trip</h1>
+      <p class="section__description">
+        Fill out the form below and our travel experts will create the perfect itinerary for you
+      </p>
+    </section>
+
+    <section class="section__container booking__container">
+      <div class="booking__grid">
+        <div class="booking__form">
+          <h2>Trip Booking Form</h2>
+          <form id="bookingForm">
+            <div class="form__section">
+              <h3>Personal Information</h3>
+              <div class="form__row">
+                <div class="form__group">
+                  <label for="firstName">First Name *</label>
+                  <input type="text" id="firstName" name="firstName" required>
+                </div>
+                <div class="form__group">
+                  <label for="lastName">Last Name *</label>
+                  <input type="text" id="lastName" name="lastName" required>
+                </div>
+              </div>
+              
+              <div class="form__row">
+                <div class="form__group">
+                  <label for="email">Email Address *</label>
+                  <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form__group">
+                  <label for="phone">Phone Number *</label>
+                  <input type="tel" id="phone" name="phone" value="+91 " required>
+                </div>
+              </div>
+            </div>
+
+            <div class="form__section">
+              <h3>Trip Details</h3>
+              <div class="form__row">
+                <div class="form__group">
+                  <label for="destination">Preferred Destination *</label>
+                  <select id="destination" name="destination" required>
+                    <option value="">Select Destination</option>
+                    <option value="europe">Europe Tour</option>
+                    <option value="southeast-asia">Southeast Asia</option>
+                    <option value="dubai">Dubai</option>
+                    <option value="usa">United States</option>
+                    <option value="kashmir">Kashmir</option>
+                    <option value="rajasthan">Rajasthan</option>
+                    <option value="kerala">Kerala</option>
+                    <option value="goa">Goa</option>
+                    <option value="custom">Custom Destination</option>
+                  </select>
+                </div>
+                <div class="form__group">
+                  <label for="tripType">Trip Type *</label>
+                  <select id="tripType" name="tripType" required>
+                    <option value="">Select Trip Type</option>
+                    <option value="family">Family Trip</option>
+                    <option value="honeymoon">Honeymoon</option>
+                    <option value="adventure">Adventure</option>
+                    <option value="business">Business Travel</option>
+                    <option value="solo">Solo Travel</option>
+                    <option value="group">Group Tour</option>
+                  </select>
+                </div>
+              </div>
+              
+              <div class="form__row">
+                <div class="form__group">
+                  <label for="departureDate">Departure Date *</label>
+                  <input type="date" id="departureDate" name="departureDate" required>
+                </div>
+                <div class="form__group">
+                  <label for="returnDate">Return Date *</label>
+                  <input type="date" id="returnDate" name="returnDate" required>
+                </div>
+              </div>
+              
+              <div class="form__row">
+                <div class="form__group">
+                  <label for="adults">Number of Adults *</label>
+                  <select id="adults" name="adults" required>
+                    <option value="">Select</option>
+                    <option value="1">1 Adult</option>
+                    <option value="2">2 Adults</option>
+                    <option value="3">3 Adults</option>
+                    <option value="4">4 Adults</option>
+                    <option value="5+">5+ Adults</option>
+                  </select>
+                </div>
+                <div class="form__group">
+                  <label for="children">Number of Children</label>
+                  <select id="children" name="children">
+                    <option value="0">No Children</option>
+                    <option value="1">1 Child</option>
+                    <option value="2">2 Children</option>
+                    <option value="3">3 Children</option>
+                    <option value="4+">4+ Children</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="form__section">
+              <h3>Preferences</h3>
+              <div class="form__row">
+                <div class="form__group">
+                  <label for="budget">Budget Range (per person) *</label>
+                  <select id="budget" name="budget" required>
+                    <option value="">Select Budget</option>
+                    <option value="budget">Budget (₹15,000 - ₹30,000)</option>
+                    <option value="standard">Standard (₹30,000 - ₹60,000)</option>
+                    <option value="premium">Premium (₹60,000 - ₹1,00,000)</option>
+                    <option value="luxury">Luxury (₹1,00,000+)</option>
+                  </select>
+                </div>
+                <div class="form__group">
+                  <label for="accommodation">Accommodation Preference</label>
+                  <select id="accommodation" name="accommodation">
+                    <option value="">No Preference</option>
+                    <option value="3star">3 Star Hotels</option>
+                    <option value="4star">4 Star Hotels</option>
+                    <option value="5star">5 Star Hotels</option>
+                    <option value="resort">Resorts</option>
+                    <option value="boutique">Boutique Hotels</option>
+                  </select>
+                </div>
+              </div>
+              
+              <div class="form__group">
+                <label for="specialRequests">Special Requests / Additional Information</label>
+                <textarea id="specialRequests" name="specialRequests" rows="4" placeholder="Any special requirements, dietary restrictions, accessibility needs, or other preferences..."></textarea>
+              </div>
+            </div>
+
+            <div class="form__section">
+              <div class="form__checkbox">
+                <input type="checkbox" id="newsletter" name="newsletter">
+                <label for="newsletter">Subscribe to our newsletter for travel deals and updates</label>
+              </div>
+              
+              <div class="form__checkbox">
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">I agree to the <a href="#">Terms and Conditions</a> and <a href="#">Privacy Policy</a> *</label>
+              </div>
+            </div>
+
+            <button type="submit" class="btn form__btn">Submit Booking Request</button>
+          </form>
+        </div>
+        
+        <div class="booking__info">
+          <div class="booking__card">
+            <h3>Why Book With Us?</h3>
+            <ul class="booking__features">
+              <li><i class="ri-check-line"></i> Best Price Guarantee</li>
+              <li><i class="ri-check-line"></i> 24/7 Customer Support</li>
+              <li><i class="ri-check-line"></i> Customized Itineraries</li>
+              <li><i class="ri-check-line"></i> Expert Travel Guidance</li>
+              <li><i class="ri-check-line"></i> Secure Payment Options</li>
+              <li><i class="ri-check-line"></i> Travel Insurance Available</li>
+            </ul>
+          </div>
+          
+          <div class="booking__card">
+            <h3>Contact Our Experts</h3>
+            <div class="contact__quick">
+              <div class="contact__item">
+                <i class="ri-phone-fill"></i>
+                <div>
+                  <h4>Call Us</h4>
+                  <p><a href="tel:+919426547748">+91 9426547748</a></p>
+                </div>
+              </div>
+              <div class="contact__item">
+                <i class="ri-mail-line"></i>
+                <div>
+                  <h4>Email Us</h4>
+                  <p><a href="mailto:bookings@skywingstravel.com">bookings@skywingstravel.com</a></p>
+                </div>
+              </div>
+              <div class="contact__item">
+                <i class="ri-time-line"></i>
+                <div>
+                  <h4>Business Hours</h4>
+                  <p>Mon-Sat: 9AM-8PM</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="booking__card">
+            <h3>Popular Packages</h3>
+            <div class="popular__packages">
+              <div class="mini__package">
+                <h4>European Grand Tour</h4>
+                <p>12 Days | From ₹1,65,000</p>
+              </div>
+              <div class="mini__package">
+                <h4>Dubai Luxury</h4>
+                <p>6 Days | From ₹68,000</p>
+              </div>
+              <div class="mini__package">
+                <h4>Kashmir Paradise</h4>
+                <p>7 Days | From ₹28,000</p>
+              </div>
+            </div>
+            <button class="btn btn__secondary" onclick="window.location.href='packages.html'">View All Packages</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="section__container footer__container">
+        <div class="footer__col">
+          <div class="footer__logo">
+            <a href="index.html" class="logo">Skywings</a>
+          </div>
+          <p>
+            Explore the world with ease and excitement through our comprehensive
+            travel platform. Your journey begins here, where seamless planning
+            meets unforgettable experiences.
+          </p>
+          <ul class="footer__socials">
+            <li>
+              <a href="#"><i class="ri-facebook-fill"></i></a>
+            </li>
+            <li>
+              <a href="#"><i class="ri-instagram-line"></i></a>
+            </li>
+            <li>
+              <a href="#"><i class="ri-youtube-line"></i></a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Quick Links</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Contact Us</h4>
+          <ul class="footer__links">
+            <li>
+              <a href="tel:+919426547748">
+                <span><i class="ri-phone-fill"></i></span> +91 9426547748
+              </a>
+            </li>
+            <li>
+              <a href="mailto:info@skywingstravel.com">
+                <span><i class="ri-record-mail-line"></i></span> info@skywingstravel.com
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <span><i class="ri-map-pin-2-fill"></i></span> Mumbai, India
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Subscribe</h4>
+          <form action="/">
+            <input type="text" placeholder="Enter your email" />
+            <button class="btn">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer__bar">
+        Copyright © 2024 Skywings Travel. All rights reserved.
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script>
+      document.getElementById('bookingForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        alert('Thank you for your booking request! Our travel expert will contact you within 24 hours to discuss your trip details.');
+        // You can add form submission logic here
+      });
+      
+      // Set minimum date to today
+      const today = new Date().toISOString().split('T')[0];
+      document.getElementById('departureDate').setAttribute('min', today);
+      document.getElementById('returnDate').setAttribute('min', today);
+      
+      // Update return date minimum when departure date changes
+      document.getElementById('departureDate').addEventListener('change', function() {
+        document.getElementById('returnDate').setAttribute('min', this.value);
+      });
+    </script>
+  </body>
+</html>

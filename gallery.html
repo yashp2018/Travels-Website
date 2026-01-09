@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Gallery | Skywings Travel</title>
+  </head>
+  <body>
+    <nav>
+      <div class="nav__header">
+        <div class="nav__logo">
+          <a href="index.html" class="logo">Skywings</a>
+        </div>
+        <div class="nav__menu__btn" id="menu-btn">
+          <i class="ri-menu-line"></i>
+        </div>
+      </div>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="about.html">ABOUT</a></li>
+        <li><a href="destinations.html">DESTINATIONS</a></li>
+        <li><a href="packages.html">PACKAGES</a></li>
+        <li><a href="gallery.html">GALLERY</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+        <li><a href="booking.html">BOOK TRIP</a></li>
+      </ul>
+      <div class="nav__btns">
+        <button class="btn" onclick="window.location.href='booking.html'">BOOK TRIP</button>
+      </div>
+    </nav>
+
+    <section class="section__container gallery__hero">
+      <h1 class="section__header">Travel Gallery</h1>
+      <p class="section__description">
+        Explore stunning destinations through the eyes of our travelers
+      </p>
+    </section>
+
+    <section class="section__container gallery__filters">
+      <div class="filter__buttons">
+        <button class="filter__btn active" data-filter="all">All</button>
+        <button class="filter__btn" data-filter="international">International</button>
+        <button class="filter__btn" data-filter="domestic">Domestic</button>
+        <button class="filter__btn" data-filter="adventure">Adventure</button>
+        <button class="filter__btn" data-filter="cultural">Cultural</button>
+        <button class="filter__btn" data-filter="beach">Beach</button>
+      </div>
+    </section>
+
+    <section class="section__container gallery__container">
+      <div class="gallery__grid">
+        <div class="gallery__item" data-category="international cultural">
+          <img src="assets/destination-1.jpg" alt="Paris Eiffel Tower" />
+          <div class="gallery__overlay">
+            <h3>Eiffel Tower</h3>
+            <p>Paris, France</p>
+            <span class="gallery__category">Cultural</span>
+          </div>
+        </div>
+        
+        <div class="gallery__item" data-category="international beach">
+          <img src="assets/destination-3.jpg" alt="Bali Beach" />
+          <div class="gallery__overlay">
+            <h3>Tropical Paradise</h3>
+            <p>Bali, Indonesia</p>
+            <span class="gallery__category">Beach</span>
+          </div>
+        </div>
+        
+        <div class="gallery__item" data-category="international cultural">
+          <img src="assets/destination-2.jpg" alt="New York City" />
+          <div class="gallery__overlay">
+            <h3>Times Square</h3>
+            <p>New York, USA</p>
+            <span class="gallery__category">Cultural</span>
+          </div>
+        </div>
+        
+        <div class="gallery__item" data-category="domestic adventure">
+          <img src="assets/showcase.jpg" alt="Kashmir Mountains" />
+          <div class="gallery__overlay">
+            <h3>Snow Mountains</h3>
+            <p>Kashmir, India</p>
+            <span class="gallery__category">Adventure</span>
+          </div>
+        </div>
+        
+        <div class="gallery__item" data-category="domestic cultural">
+          <img src="assets/header-bg.jpg" alt="Rajasthan Palace" />
+          <div class="gallery__overlay">
+            <h3>Royal Palace</h3>
+            <p>Rajasthan, India</p>
+            <span class="gallery__category">Cultural</span>
+          </div>
+        </div>
+        
+        <div class="gallery__item" data-category="domestic beach">
+          <img src="assets/destination-1.jpg" alt="Goa Beach" />
+          <div class="gallery__overlay">
+            <h3>Golden Beach</h3>
+            <p>Goa, India</p>
+            <span class="gallery__category">Beach</span>
+          </div>
+        </div>
+        
+        <div class="gallery__item" data-category="international adventure">
+          <img src="assets/destination-2.jpg" alt="Swiss Alps" />
+          <div class="gallery__overlay">
+            <h3>Swiss Alps</h3>
+            <p>Switzerland</p>
+            <span class="gallery__category">Adventure</span>
+          </div>
+        </div>
+        
+        <div class="gallery__item" data-category="domestic cultural">
+          <img src="assets/destination-3.jpg" alt="Kerala Backwaters" />
+          <div class="gallery__overlay">
+            <h3>Backwaters</h3>
+            <p>Kerala, India</p>
+            <span class="gallery__category">Cultural</span>
+          </div>
+        </div>
+        
+        <div class="gallery__item" data-category="international beach">
+          <img src="assets/showcase.jpg" alt="Maldives" />
+          <div class="gallery__overlay">
+            <h3>Crystal Waters</h3>
+            <p>Maldives</p>
+            <span class="gallery__category">Beach</span>
+          </div>
+        </div>
+        
+        <div class="gallery__item" data-category="international cultural">
+          <img src="assets/header-bg.jpg" alt="Dubai Skyline" />
+          <div class="gallery__overlay">
+            <h3>Modern Skyline</h3>
+            <p>Dubai, UAE</p>
+            <span class="gallery__category">Cultural</span>
+          </div>
+        </div>
+        
+        <div class="gallery__item" data-category="domestic adventure">
+          <img src="assets/destination-1.jpg" alt="Himalayas" />
+          <div class="gallery__overlay">
+            <h3>Himalayan Trek</h3>
+            <p>Himachal Pradesh, India</p>
+            <span class="gallery__category">Adventure</span>
+          </div>
+        </div>
+        
+        <div class="gallery__item" data-category="international adventure">
+          <img src="assets/destination-2.jpg" alt="Grand Canyon" />
+          <div class="gallery__overlay">
+            <h3>Grand Canyon</h3>
+            <p>Arizona, USA</p>
+            <span class="gallery__category">Adventure</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section__container video__section">
+      <h2 class="section__header">Travel Experiences</h2>
+      <p class="section__description">Watch our travelers share their amazing experiences</p>
+      <div class="video__grid">
+        <div class="video__card">
+          <div class="video__thumbnail">
+            <img src="assets/destination-1.jpg" alt="Europe Tour Video" />
+            <div class="play__button">
+              <i class="ri-play-circle-fill"></i>
+            </div>
+          </div>
+          <h4>European Grand Tour</h4>
+          <p>Experience the best of Europe in 12 days</p>
+        </div>
+        
+        <div class="video__card">
+          <div class="video__thumbnail">
+            <img src="assets/destination-3.jpg" alt="Bali Adventure" />
+            <div class="play__button">
+              <i class="ri-play-circle-fill"></i>
+            </div>
+          </div>
+          <h4>Bali Adventure</h4>
+          <p>Tropical paradise and cultural immersion</p>
+        </div>
+        
+        <div class="video__card">
+          <div class="video__thumbnail">
+            <img src="assets/showcase.jpg" alt="Kashmir Beauty" />
+            <div class="play__button">
+              <i class="ri-play-circle-fill"></i>
+            </div>
+          </div>
+          <h4>Kashmir Paradise</h4>
+          <p>Heaven on Earth - Kashmir's natural beauty</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section__container testimonial__gallery">
+      <h2 class="section__header">Traveler Stories</h2>
+      <div class="testimonial__grid">
+        <div class="testimonial__card">
+          <div class="testimonial__image">
+            <img src="assets/client-1.jpg" alt="Happy Traveler" />
+          </div>
+          <div class="testimonial__content">
+            <p>"The European tour was absolutely amazing! Every detail was perfectly planned."</p>
+            <h4>Rahul Sharma</h4>
+            <span>European Grand Tour</span>
+          </div>
+        </div>
+        
+        <div class="testimonial__card">
+          <div class="testimonial__image">
+            <img src="assets/client-2.jpg" alt="Happy Traveler" />
+          </div>
+          <div class="testimonial__content">
+            <p>"Bali was a dream come true! The beaches, culture, and hospitality were incredible."</p>
+            <h4>Priya Patel</h4>
+            <span>Bali Adventure</span>
+          </div>
+        </div>
+        
+        <div class="testimonial__card">
+          <div class="testimonial__image">
+            <img src="assets/client-3.jpg" alt="Happy Traveler" />
+          </div>
+          <div class="testimonial__content">
+            <p>"Kashmir's beauty is beyond words. The houseboat experience was unforgettable!"</p>
+            <h4>Amit Kumar</h4>
+            <span>Kashmir Paradise</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section__container cta__section">
+      <div class="cta__content">
+        <h2>Ready to Create Your Own Memories?</h2>
+        <p>Join thousands of happy travelers and start your journey today</p>
+        <div class="cta__buttons">
+          <button class="btn" onclick="window.location.href='booking.html'">Book Your Trip</button>
+          <button class="btn btn__secondary" onclick="window.location.href='packages.html'">View Packages</button>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="section__container footer__container">
+        <div class="footer__col">
+          <div class="footer__logo">
+            <a href="index.html" class="logo">Skywings</a>
+          </div>
+          <p>
+            Explore the world with ease and excitement through our comprehensive
+            travel platform. Your journey begins here, where seamless planning
+            meets unforgettable experiences.
+          </p>
+          <ul class="footer__socials">
+            <li>
+              <a href="#"><i class="ri-facebook-fill"></i></a>
+            </li>
+            <li>
+              <a href="#"><i class="ri-instagram-line"></i></a>
+            </li>
+            <li>
+              <a href="#"><i class="ri-youtube-line"></i></a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Quick Links</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Contact Us</h4>
+          <ul class="footer__links">
+            <li>
+              <a href="tel:+919426547748">
+                <span><i class="ri-phone-fill"></i></span> +91 9426547748
+              </a>
+            </li>
+            <li>
+              <a href="mailto:info@skywingstravel.com">
+                <span><i class="ri-record-mail-line"></i></span> info@skywingstravel.com
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <span><i class="ri-map-pin-2-fill"></i></span> Mumbai, India
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Subscribe</h4>
+          <form action="/">
+            <input type="text" placeholder="Enter your email" />
+            <button class="btn">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer__bar">
+        Copyright © 2024 Skywings Travel. All rights reserved.
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script>
+      // Gallery filter functionality
+      const filterButtons = document.querySelectorAll('.filter__btn');
+      const galleryItems = document.querySelectorAll('.gallery__item');
+
+      filterButtons.forEach(button => {
+        button.addEventListener('click', () => {
+          // Remove active class from all buttons
+          filterButtons.forEach(btn => btn.classList.remove('active'));
+          // Add active class to clicked button
+          button.classList.add('active');
+          
+          const filterValue = button.getAttribute('data-filter');
+          
+          galleryItems.forEach(item => {
+            if (filterValue === 'all') {
+              item.style.display = 'block';
+            } else {
+              const categories = item.getAttribute('data-category');
+              if (categories.includes(filterValue)) {
+                item.style.display = 'block';
+              } else {
+                item.style.display = 'none';
+              }
+            }
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
